@@ -30,7 +30,7 @@ This lists only the services that were changed.
 >  * /list
 >    * moved to “biocode-fims/rest/projects/list”
 >  * /graphs/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/graphs
+>    * moved to “biocode-fims/rest/projects/{projectId}/graphs"
 >  * /myGraphs
 >    * moved to “biocode-fims/rest/projects/myGraphs”
 >  * /myDatasets
@@ -42,9 +42,9 @@ This lists only the services that were changed.
 >  * /configEditorAsTable/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/metadataEditor”
 >  * /updateConfig/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/metadata/update
+>    * moved to “biocode-fims/rest/projects/{projectId}/metadata/update"
 >  * /removeUser/{projectId}/{userId}
->    * moved to “biocode-fims/rest/projects/{projectId}/admin/removeUser/{userId}
+>    * moved to “biocode-fims/rest/projects/{projectId}/admin/removeUser/{userId}"
 >  * /addUser
 >    * moved to “biocode-fims/rest/projects/{projectId}/admin/addUser”
 >  * /listProjectUsersAsTable/{projectId}
@@ -64,42 +64,43 @@ This lists only the services that were changed.
 >  * /associate
 >    * moved to "biocode-fims/rest/expeditions/associate"
 >  * /validateExpedition/{projectId}/{expeditionCode}
->    * moved to "biocode-fims/rest/expeditions/validate/{projectId}/{expeditionCode}
+>    * moved to "biocode-fims/rest/expeditions/validate/{projectId}/{expeditionCode}"
 >  * /
 >    * moved to “biocode-fims/rest/expeditions/”
 >  * /graphMetadata/{graph}
 >    * moved to “biocode-fims/rest/expeditions/graphMetadata/{graph}”
 >  * /{projectId}/{expeditionCode}/{resourceAlias}
->    * moved to “biocode-fims/rest/expeditions/{projectId}/{expeditionCode}/{resourceAlias}
+>    * moved to “biocode-fims/rest/expeditions/{projectId}/{expeditionCode}/{resourceAlias}"
 >  * /deepRoots/{projectId}/{expeditionCode}
 >    * removed
 >  * /list/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/expeditions
+>    * moved to “biocode-fims/rest/projects/{projectId}/expeditions"
 >  * /resourcesAsTable/{expeditionId}
->    * moved to “biocode-fims/rest/expeditions/{expeditionId}/resourcesAsTable
+>    * moved to “biocode-fims/rest/expeditions/{expeditionId}/resourcesAsTable"
 >  * /datasetsAsTable/{expeditionId}
->    * moved to “biocode-fims/rest/expeditions/{expeditionId}/datasetsAsTable
+>    * moved to “biocode-fims/rest/expeditions/{expeditionId}/datasetsAsTable"
 >  * /admin/listExpeditionsAsTable/{projectId}
+>    * moved to "biocode-fims/rest/projects/{projectId}/admin/expeditions"
 >  * /admin/publicExpeditions
 >    * moved to “biocode-fims/rest/expeditions/admin/updateStatus”
 >  * /publicExpedition/{projectId}/{expeditionCode}/{publicStatus}
->    * moved to “biocode-fims/rest/expeditions/updateStatus/{projectId}/{expeditionCode}/{publicStatus}
+>    * moved to “biocode-fims/rest/expeditions/updateStatus/{projectId}/{expeditionCode}/{publicStatus}"
 
 **/userService**
 >  * /create
 >    * moved to “biocode-fims/rest/users/admin/create” 
 >  * /createFormAsTable
->    * moved to “biocode-fims/rest/users/admin/createUserForm
+>    * moved to “biocode-fims/rest/users/admin/createUserForm"
 >  * /profile/update/{username}
 >    * moved to “biocode-fims/rest/users/profile/update”
 >  * /profile/update
 >    * moved to “biocode-fims/rest/users/profile/update”
 >  * /profile/listEditorAsTable/{username}
->    * moved to “biocode-fims/rest/users/admin/profile/listEditorAsTable/{username}
+>    * moved to “biocode-fims/rest/users/admin/profile/listEditorAsTable/{username}"
 >  * /profile/listEditorAsTable
->    * moved to “biocode-fims/rest/users/profile/listEditorAsTable
+>    * moved to “biocode-fims/rest/users/profile/listEditorAsTable"
 >  * /profile/listAsTable
->    * moved to “biocode-fims/rest/users/profile/listAsTable
+>    * moved to “biocode-fims/rest/users/profile/listAsTable"
 >  * /oauth
 >    * moved to “biocode-fims/rest/users/profile”
 
@@ -140,31 +141,31 @@ This lists only the services that were changed.
 
 **/mapping**
 >  * /filterOptions/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/filterOptions
+>    * moved to “biocode-fims/rest/projects/{projectId}/filterOptions"
 
 **/query**
 >  * /json (GET)
->    * moved to “biocode-fims/rest/projects/query/json (GET)
+>    * moved to “biocode-fims/rest/projects/query/json" (GET)
 >  * / json (POST)
->    * moved to “biocode-fims/rest/projects/query/json (POST)
+>    * moved to “biocode-fims/rest/projects/query/json" (POST)
 >  * /kml (GET) 
->    * moved to “biocode-fims/rest/projects/query/kml (GET)
+>    * moved to “biocode-fims/rest/projects/query/kml" (GET)
 >  * /kml (POST)
->    * moved to “biocode-fims/rest/projects/query/kml (POST)
+>    * moved to “biocode-fims/rest/projects/query/kml" (POST)
 >  * /cspace
->    * moved to “biocode-fims/rest/projects/query/cspace
+>    * moved to “biocode-fims/rest/projects/query/cspace"
 >  * /excel (GET)
->    * moved to “biocode-fims/rest/projects/query/excel (GET)
+>    * moved to “biocode-fims/rest/projects/query/excel" (GET)
 >  * /excel (POST)
->    * moved to “biocode-fims/rest/projects/query/excel (POST)
+>    * moved to “biocode-fims/rest/projects/query/excel" (POST)
 >  * /tab (GET)
->    * moved to “biocode-fims/rest/projects/query/tab (GET)
+>    * moved to “biocode-fims/rest/projects/query/tab" (GET)
 >  * /tab (POST)
->    * moved to “biocode-fims/rest/projects/query/tab (POST)
+>    * moved to “biocode-fims/rest/projects/query/tab" (POST)
 
 **/templates**
 >  * /attributes
->    * moved to “biocode-fims/rest/projects/{projectId}/attributes 
+>    * moved to “biocode-fims/rest/projects/{projectId}/attributes "
 >  * /getConfig/{projectId}/{configName}
 >    * moved to “biocode-fims/rest/projects/{projectId}/getTemplateConfig/{configName}”
 >  * /getConfigs/{projectId}
@@ -176,17 +177,17 @@ This lists only the services that were changed.
 >  * /abstract
 >    * moved to “biocode-fims/rest/projects/{projectId}/abstract”
 >  * /createExcel
->    * moved to “biocode-fims/rest/projects/createExcel
+>    * moved to “biocode-fims/rest/projects/createExcel"
 >  * /definition
->    * moved to “biocode-fims/rest/projects/{projectId}/getDefinition/{columnName}
+>    * moved to “biocode-fims/rest/projects/{projectId}/getDefinition/{columnName}"
 
 **/utils**
 >  * /refreshCache/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/attributes 
+>    * moved to “biocode-fims/rest/projects/{projectId}/attributes" 
 >  * /expeditionCodes/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/expeditions
+>    * moved to “biocode-fims/rest/projects/{projectId}/expeditions"
 >  * /graphs/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/graphs
+>    * moved to “biocode-fims/rest/projects/{projectId}/graphs"
 >  * /validateExpedition/{projectId}/{expeditionCode}
 >    * moved to "biocode-fims/rest/expeditions/validate/{projectId}/{expeditionCode}"
 >  * /getListFields/{listName}
@@ -201,9 +202,9 @@ This lists only the services that were changed.
 >  * /getDatasetDashboard
 >    * removed
 >  * /updatePublicStatus
->    * moved to “biocode-fims/rest/expeditions/updateStatus/{projectId}/{expeditionCode}/{publicStatus}
+>    * moved to “biocode-fims/rest/expeditions/updateStatus/{projectId}/{expeditionCode}/{publicStatus}"
 >  * /getLatLongColumns/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/getLatLongColumns
+>    * moved to “biocode-fims/rest/projects/{projectId}/getLatLongColumns"
 
 **/validate**
 >  * /continue_nmnh

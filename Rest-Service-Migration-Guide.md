@@ -31,10 +31,13 @@ This lists only the services that were changed.
 >    * moved to “biocode-fims/rest/projects/list”
 >  * /graphs/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/graphs"
+>    * "ark" => "identifier"
 >  * /myGraphs
 >    * moved to “biocode-fims/rest/projects/myGraphs”
+>    * "ark" => "identifier"
 >  * /myDatasets
 >    * moved to “biocode-fims/rest/projects/myDatasets”
+>    * "ark" => "identifier"
 >  * /admin/list
 >    * moved to “biocode-fims/rest/projects/admin/list” 
 >  * /configAsTable/{projectId}
@@ -71,6 +74,7 @@ This lists only the services that were changed.
 >    * moved to “biocode-fims/rest/expeditions/graphMetadata/{graph}”
 >  * /{projectId}/{expeditionCode}/{resourceAlias}
 >    * moved to “biocode-fims/rest/expeditions/{projectId}/{expeditionCode}/{resourceAlias}"
+>    * "ark" => "identifier"
 >  * /deepRoots/{projectId}/{expeditionCode}
 >    * removed
 >  * /list/{projectId}
@@ -142,6 +146,8 @@ This lists only the services that were changed.
 **/mapping**
 >  * /filterOptions/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/filterOptions"
+>    * return JSONArray of JSONObjects
+>      * JSONObject contains "column" & "uri" attributes
 
 **/query**
 >  * /json (GET)
@@ -183,7 +189,7 @@ This lists only the services that were changed.
 
 **/utils**
 >  * /refreshCache/{projectId}
->    * moved to “biocode-fims/rest/projects/{projectId}/attributes" 
+>    * removed
 >  * /expeditionCodes/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/expeditions"
 >  * /graphs/{projectId}
@@ -211,5 +217,4 @@ This lists only the services that were changed.
 >    * removed
 >  * /continue_spreadsheet
 >    * removed
-
 

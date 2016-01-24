@@ -1,4 +1,4 @@
-This lists only the services that were changed.
+This lists only the services that were changed. To get more information about the current REST services visit  [biscicol.org:8179/biocode-fims/rest/fims.wadl](biscicol.org:8179/biocode-fims/rest/fims.wadl)
 
 ##biscicol.org/id
 **/authenticationService**
@@ -30,10 +30,10 @@ This lists only the services that were changed.
 >      * each JSONObject contains: "expeditionCode", "expeditionTitle", "ts", "identifier", "bcidId", "projectId", "webAddress", "graph"
 >  * /myGraphs
 >    * moved to “biocode-fims/rest/projects/myGraphs”
->    * "ark" => "identifier", "expedition_code" => "expeditionCode", "project_id" => "projectId", "dataset_id" => "bcidsId", "expedition_title" => "expeditionTitle"
+>    * "ark" => "identifier", "expedition_code" => "expeditionCode", "project_id" => "projectId", "dataset_id" => "bcidId", "expedition_title" => "expeditionTitle"
 >  * /myDatasets
 >    * moved to “biocode-fims/rest/projects/myDatasets”
->    * "ark" => "identifier", "dataset_id" => "bcidsId"
+>    * "ark" => "identifier", "dataset_id" => "bcidId"
 >  * /admin/list
 >    * moved to “biocode-fims/rest/projects/admin/list” 
 >    * now returns a JSONArray of "project" JSONObjects
@@ -237,4 +237,3 @@ This lists only the services that were changed.
 >    * removed
 >  * /continue_spreadsheet
 >    * removed
-

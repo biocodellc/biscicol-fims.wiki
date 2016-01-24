@@ -1,4 +1,4 @@
-This lists only the services that were changed. To get more information about the current REST services visit  [biscicol.org:8179/biocode-fims/rest/fims.wadl](biscicol.org:8179/biocode-fims/rest/fims.wadl)
+This lists only the services that were changed. To get more information about the current REST services visit  http://biscicol.org:8179/biocode-fims/rest/fims.wadl
 
 ##biscicol.org/id
 **/authenticationService**

@@ -135,8 +135,11 @@ This lists only the services that were changed.
 >    * "prefix" => "identifier"
 >  * /metadata/{datasetId}
 >    * moved to “biocode-fims/rest/bcids/metadata/{bcidId}”
+>    * returns JSONObject containing "metadataElement" JSONObjects
 >  * /list
 >    * moved to “biocode-fims/rest/bcids/list”
+>    * returns JSONArray of "bcid" JSONObjects
+>    * "identifier", "bcidId"
 >  * /listUserBCIDsAsTable
 >    * removed
 >  * /listUserExpeditionsAsTable
@@ -192,6 +195,7 @@ This lists only the services that were changed.
 >    * moved to “biocode-fims/rest/projects/{projectId}/saveTemplateConfig”
 >  * /abstract
 >    * moved to “biocode-fims/rest/projects/{projectId}/abstract”
+>    * returns JSONObject with "abstract"
 >  * /createExcel
 >    * moved to “biocode-fims/rest/projects/createExcel"
 >  * /definition
@@ -202,8 +206,13 @@ This lists only the services that were changed.
 >    * removed
 >  * /expeditionCodes/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/expeditions"
+>    * now returns JSONArray of "expedition" JSONObjects
+>    * each "expedition" object contains:
+>      * "expeditionCode", "expeditionTitle", "public", "expeditionId"
 >  * /graphs/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/graphs"
+>    * now returns a JSONArray of "graph" JSONObjects
+>      * each JSONObject contains: "expeditionCode", "expeditionTitle", "ts", "identifier", "bcidId", "projectId", "webAddress", "graph"
 >  * /validateExpedition/{projectId}/{expeditionCode}
 >    * moved to "biocode-fims/rest/expeditions/validate/{projectId}/{expeditionCode}"
 >  * /getListFields/{listName}

@@ -2,23 +2,15 @@ This lists only the services that were changed.
 
 ##biscicol.org/id
 **/authenticationService**
->  * /login
->    * no change
 >  * /loginLDAP
 >    * moved to nmnh-fims
 >  * /entrustChallenge
 >    * moved to nmnh-fims
->  * /logout
->    * no change
->  * /oauth/authorize
->    * no change
 >  * /oauth/access_token
->    * new PostParams:
+>    * additional PostParams:
 >      * grant_type: optional. If grant_type = “password”, then the user will be authenticated with the provided username and password POST params. Thus skipping the need to call “/oauth/authorize” service 1st
 >      * username: required if grant_type = “password”
 >      * password: required if grant_type = “password”
->  * /oauth/refresh
->    * no change
 >  * /reset
 >    * moved to “biocode-fims/rest/users/resetPassword”
 >  * /sendResetToken
@@ -29,17 +21,22 @@ This lists only the services that were changed.
 >    * removed
 >  * /list
 >    * moved to “biocode-fims/rest/projects/list”
+>    * now returns a JSONArray of "project" JSONObjects
+>      * each JSONObject contains: "projectId", "projectCode", "projectTitle", "validationXml"
 >  * /graphs/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/graphs"
->    * "ark" => "identifier"
+>    * now returns a JSONArray of "graph" JSONObjects
+>      * each JSONObject contains: "expeditionCode", "expeditionTitle", "ts", "identifier", "bcidId", "projectId", "webAddress", "graph"
 >  * /myGraphs
 >    * moved to “biocode-fims/rest/projects/myGraphs”
->    * "ark" => "identifier"
+>    * "ark" => "identifier", "expedition_code" => "expeditionCode", "project_id" => "projectId", "dataset_id" => "bcidsId", "expedition_title" => "expeditionTitle"
 >  * /myDatasets
 >    * moved to “biocode-fims/rest/projects/myDatasets”
->    * "ark" => "identifier"
+>    * "ark" => "identifier", "dataset_id" => "bcidsId"
 >  * /admin/list
 >    * moved to “biocode-fims/rest/projects/admin/list” 
+>    * now returns a JSONArray of "project" JSONObjects
+>      * each JSONObject contains: "projectId", "projectCode", "projectTitle", "validationXml"
 >  * /configAsTable/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/metadata”	
 >  * /configEditorAsTable/{projectId}
@@ -54,6 +51,8 @@ This lists only the services that were changed.
 >    * moved to “biocode-fims/rest/projects/{projectId}/users”
 >  * /listUserProjects
 >    * moved to “biocode-fims/rest/projects/user/list”
+>    * now returns a JSONArray of "project" JSONObjects
+>      * each JSONObject contains: "projectId", "projectCode", "projectTitle", "validationXml"
 >  * /saveTemplateConfig
 >    * moved to “biocode-fims/rest/projects/{projectId}/saveTemplateConfig”
 >  * /getTemplateConfigs/{projectId}
@@ -70,8 +69,12 @@ This lists only the services that were changed.
 >    * moved to "biocode-fims/rest/expeditions/validate/{projectId}/{expeditionCode}"
 >  * /
 >    * moved to “biocode-fims/rest/expeditions/”
+>    * now returns JSONObject of expeditionMetadata
+>      * "identifier", "public", "expeditionCode", "expeditionTitle", "expeditionId", "projectId"
 >  * /graphMetadata/{graph}
 >    * moved to “biocode-fims/rest/expeditions/graphMetadata/{graph}”
+>    * now returns JSONObject of graphMetadata
+>      * "graph", "projectId", "expeditionOwner", "uploader", "timestamp", "identifier", "resourceType", "finalCopy", "isPublic", "expeditionCode", "expeditionTitle"
 >  * /{projectId}/{expeditionCode}/{resourceAlias}
 >    * moved to “biocode-fims/rest/expeditions/{projectId}/{expeditionCode}/{resourceAlias}"
 >    * "ark" => "identifier"
@@ -79,6 +82,9 @@ This lists only the services that were changed.
 >    * removed
 >  * /list/{projectId}
 >    * moved to “biocode-fims/rest/projects/{projectId}/expeditions"
+>    * now returns JSONArray of "expedition" JSONObjects
+>    * each "expedition" object contains:
+>      * "expeditionCode", "expeditionTitle", "public", "expeditionId"
 >  * /resourcesAsTable/{expeditionId}
 >    * moved to “biocode-fims/rest/expeditions/{expeditionId}/resourcesAsTable"
 >  * /datasetsAsTable/{expeditionId}
@@ -97,8 +103,10 @@ This lists only the services that were changed.
 >    * moved to “biocode-fims/rest/users/admin/createUserForm"
 >  * /profile/update/{username}
 >    * moved to “biocode-fims/rest/users/profile/update”
+>    * now return JSONObject with: "adminAccess", "returnTo"
 >  * /profile/update
 >    * moved to “biocode-fims/rest/users/profile/update”
+>    * now return JSONObject with: "adminAccess", "returnTo"
 >  * /profile/listEditorAsTable/{username}
 >    * moved to “biocode-fims/rest/users/admin/profile/listEditorAsTable/{username}"
 >  * /profile/listEditorAsTable
@@ -107,6 +115,7 @@ This lists only the services that were changed.
 >    * moved to “biocode-fims/rest/users/profile/listAsTable"
 >  * /oauth
 >    * moved to “biocode-fims/rest/users/profile”
+>    * now return JSONObject with: "firstName", "lastName", "email", "institution", "hasSetPassword", "userId", "username", "projectAdmin"
 
 **/elementService**
 >  * /select/{select}
@@ -123,6 +132,7 @@ This lists only the services that were changed.
 **/groupService**
 >  * /
 >    * moved to “biocode-fims/rest/bcids/”
+>    * "prefix" => "identifier"
 >  * /metadata/{datasetId}
 >    * moved to “biocode-fims/rest/bcids/metadata/{bcidId}”
 >  * /list

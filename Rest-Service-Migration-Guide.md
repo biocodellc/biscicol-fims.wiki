@@ -7,6 +7,7 @@ This lists only the services that were changed.
 >  * /entrustChallenge
 >    * moved to nmnh-fims
 >  * /oauth/access_token
+>    * moved to "id/authenticationService/oauth/accessToken"
 >    * additional PostParams:
 >      * grant_type: optional. If grant_type = “password”, then the user will be authenticated with the provided username and password POST params. Thus skipping the need to call “/oauth/authorize” service 1st
 >      * username: required if grant_type = “password”

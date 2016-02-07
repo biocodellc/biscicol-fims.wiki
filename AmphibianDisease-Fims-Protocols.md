@@ -1,3 +1,6 @@
+* With all of the following data parameters, you must replace the {....} with values of your choosing. 
+* Unless otherwise noted, the params must be sent with the type 'application/x-www-form-urlencoded'.
+
 # Mint Bcid
 
 1. Login:
@@ -29,7 +32,9 @@
 
 # Validate Dataset
 
-1. Send post request to ``` http://www.biscicol.org/biocode-fims/rest/validate ``` with the following data:
+**POST params must be sent with type 'multipart/form-data'**
+
+1. Send POST request to ``` http://www.biscicol.org/biocode-fims/rest/validate ``` with the following data:
 
   * `projectId={your_projectId}`
   * `expeditionCode={your_expeditionCode}`

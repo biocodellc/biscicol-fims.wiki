@@ -43,9 +43,19 @@
 
 # Create new Expedition
 
-1. Send POST request to ``` http://www.biscicol.org/biocode-fims/rest/expeditions ``` with the following data:
 
-  * `expeditionCode={new_expeditionCode}`
-  * `expeditionTitle={new_expeditionTitle}`
-  * `projectId={your_projectId}`
-  * `public={public_expedition}`
+1. Login:
+
+  * send POST request to ``` www.biscicol.org/biocode-fims/rest/authenticationService/login ``` with the following data:
+
+    * `username=AmphibianDisease`
+    * `password={yourPassword}`
+
+2. Mint Expedition:
+
+  * send POST request to ``` http://www.biscicol.org/biocode-fims/rest/expeditions ``` with the following data:
+
+    * `expeditionCode={new_expeditionCode}`
+    * `expeditionTitle={new_expeditionTitle}`
+    * `projectId={your_projectId}`
+    * `public={public_expedition}`

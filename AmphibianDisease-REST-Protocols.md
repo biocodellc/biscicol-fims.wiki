@@ -3,9 +3,9 @@
 
 
 # Determine your projectID:
-First determine your projectID:
+First determine your projectID
 
-```http://biscicol.org/biocode-fims/rest/projects/list```
+`http://biscicol.org/biocode-fims/rest/projects/list`
 
 # Mint Bcid
 

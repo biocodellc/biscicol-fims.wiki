@@ -1,6 +1,12 @@
 * With all of the following data parameters, you must replace the {....} with values of your choosing. 
 * Unless otherwise noted, the params must be sent with the type 'application/x-www-form-urlencoded'.
 
+
+# Determine your projectID:
+First determine your projectID:
+
+```http://biscicol.org/biocode-fims/rest/projects/list```
+
 # Mint Bcid
 
 1. Login:
